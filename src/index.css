@@ -1,0 +1,17 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-mist text-night antialiased}
+.card{@apply rounded-2xl bg-white shadow-sm border border-slate-200/70}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition active:scale-95 disabled:opacity-50}
+.btn-p{@apply btn bg-brand text-white hover:bg-brandDark}
+.btn-o{@apply btn border border-slate-300 bg-white hover:bg-mist}
+.inp{@apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-brand/40}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.dark body{background:#0b1420;color:#eef2f6}
+.dark .card{background:#16263a;border-color:#23374f}
+.dark .inp,.dark .btn-o{background:#16263a;color:#eef2f6;border-color:#23374f}
+.dark .btn-o:hover{background:#1d3250}
+.dark .text-slate2{color:#94a3b8}
+.dark nav.fixed{background:#16263a;border-color:#23374f}
+.dark .bg-amber-50{background:#3a2d10}.dark .text-amber-800{color:#fcd34d}
+.dark .bg-mist{background:#0b1420}

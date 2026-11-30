@@ -1,0 +1,1 @@
+export default {darkMode:'class',content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{brand:'#16A34A',brandDark:'#14532D',night:'#101C2C',mist:'#F4F6F8',slate2:'#64748B'},fontFamily:{sans:['Manrope','Inter','sans-serif']}}}}
